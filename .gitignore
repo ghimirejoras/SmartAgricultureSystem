@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.env/
+
+# PDF reports
+*.pdf
+
+# Persistent runtime data
+persistent_data/
+
+# Ignore changes to storage.json after first commit
+Smart-AMS/data/storage.json
+
