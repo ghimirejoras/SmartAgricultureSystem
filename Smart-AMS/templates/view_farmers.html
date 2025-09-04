@@ -1,0 +1,31 @@
+<!-- view_farmers.html -->
+
+
+<!DOCTYPE html>
+<html>
+<head><title>View Farmers</title></head>
+<body>
+<h2>Farmers</h2>
+<table border="1">
+<tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Farm Type</th>
+    <th>Observations</th>
+    <th>Tasks</th>
+    <th>Transactions</th>
+</tr>
+{% for f in farmers %}
+<tr>
+    <td>{{ f.farmer_id }}</td>
+    <td>{{ f.name }}</td>
+    <td>{{ f.farm_type }}</td>
+    <td>{% for o in f.observations %}{{ o }}<br>{% endfor %}</td>
+    <td>{% for t in f.current_tasks %}{{ t.description }} ({{ t.target_date }})<br>{% endfor %}</td>
+    <td>{% for txn in f.transactions %}{{ txn.txn_id }}: {{ txn.service_type }} - ${{ txn.amount }}<br>{% endfor %}</td>
+</tr>
+{% endfor %}
+</table>
+<a href="/">Back</a>
+</body>
+</html>

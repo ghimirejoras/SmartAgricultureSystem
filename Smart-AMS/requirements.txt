@@ -1,0 +1,7 @@
+# requirements.txt
+
+boto3
+Flask
+reportlab
+pytest
+flake8

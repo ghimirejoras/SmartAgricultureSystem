@@ -1,0 +1,24 @@
+<!-- add_task -->
+
+
+
+<!DOCTYPE html>
+<html>
+<head><title>Add Task</title></head>
+<body>
+<h2>Add Task</h2>
+<form method="post">
+    Task ID: <input type="text" name="task_id" required><br>
+    Description: <input type="text" name="description" required><br>
+    Target Date: <input type="date" name="target_date" required><br>
+    Farmer:
+    <select name="farmer_id" required>
+        {% for f in farmers %}
+            <option value="{{ f.farmer_id }}">{{ f.name }}</option>
+        {% endfor %}
+    </select><br>
+    <input type="submit" value="Add Task">
+</form>
+<a href="/">Back</a>
+</body>
+</html>

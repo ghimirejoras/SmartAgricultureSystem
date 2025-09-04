@@ -1,0 +1,21 @@
+<!-- add_observation -->
+
+
+<!DOCTYPE html>
+<html>
+<head><title>Add Observation</title></head>
+<body>
+<h2>Add Observation</h2>
+<form method="post">
+    Farmer:
+    <select name="farmer_id" required>
+        {% for f in farmers %}
+            <option value="{{ f.farmer_id }}">{{ f.name }}</option>
+        {% endfor %}
+    </select><br>
+    Observation: <input type="text" name="observation" required><br>
+    <input type="submit" value="Add Observation">
+</form>
+<a href="/">Back</a>
+</body>
+</html>

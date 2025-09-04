@@ -1,0 +1,23 @@
+<!-- process_payment.html -->
+
+
+<!DOCTYPE html>
+<html>
+<head><title>Process Payment</title></head>
+<body>
+<h2>Process Payment</h2>
+<form method="post">
+    Transaction ID: <input type="text" name="txn_id" required><br>
+    Farmer:
+    <select name="farmer_id" required>
+        {% for f in farmers %}
+            <option value="{{ f.farmer_id }}">{{ f.name }}</option>
+        {% endfor %}
+    </select><br>
+    Service Type: <input type="text" name="service_type" required><br>
+    Amount: <input type="number" step="0.01" name="amount" required><br>
+    <input type="submit" value="Process Payment">
+</form>
+<a href="/">Back</a>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!-- index.html -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SAMS Home</title>
+</head>
+<body>
+    <h1>Smart Agriculture Monitoring System</h1>
+    <ul>
+        <li><a href="/add_farmer">Add/Update Farmer</a></li>
+        <li><a href="/add_task">Add Task</a></li>
+        <li><a href="/add_observation">Add Observation</a></li>
+        <li><a href="/process_payment">Process Payment</a></li>
+        <li><a href="/view_farmers">View Farmers</a></li>
+    </ul>
+
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        <ul>
+        {% for msg in messages %}
+          <li>{{ msg }}</li>
+        {% endfor %}
+        </ul>
+      {% endif %}
+    {% endwith %}
+</body>
+</html>
