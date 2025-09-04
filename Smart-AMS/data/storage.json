@@ -1,0 +1,10 @@
+// data/storage.json 
+
+
+
+{
+    "farmers": [],
+    "technicians": [],
+    "tasks": [],
+    "transactions": []
+}
